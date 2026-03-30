@@ -1,0 +1,47 @@
+<!-- Shaina Dawson
+03 / 25 / 2026
+CE07: Body Mass Calculator -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Body Mass Calculator</title>
+    <link rel="stylesheet" href="CSS/styles.css">
+</head>
+
+<body>
+    <h1>Body Mass Calculator</h1>
+    <br>
+    <h3>I will calculate your Body Mass Index (BMI), which is a measure of body fat; based on your height and weight.
+    </h3>
+    <br>
+    <P>Please enter your height, and weight below and press the button!</P>
+    <p>Please note that the inches field stops at twelve inches.</p>
+
+    <form>
+        <fieldset>
+            <br>
+            <input type="number" id="heightInFeet" step="1" min="0" max="8" required><label for="heightInFeet">
+                Ft</label>
+            <input type="number" id="inchesOnFeet" step="0.01" min="0" max="11.99" required><label for="inchesOnFeet">
+                In</label><br>
+            <br>
+            <input type="number" id="weight" step="0.01" min="0" max="1400" required><label for="weight"> Weight in
+                lbs</label><br>
+            <br>
+        </fieldset>
+        <br>
+        <button type="button" id="resultsButton">Calculate BMI</button>
+        <br>
+        <h1 id="resultsH1"></h1>
+        <img id="picture" src="IMG/underWeight.jpg" height="400" style="visibility: hidden;">
+    </form>
+
+
+    <script src="JS/script.js"></script>
+</body>
+
+</html>
